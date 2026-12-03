@@ -1,0 +1,13 @@
+node_modules/
+bin/
+obj/
+dist/
+.local-run/
+Lab8/results/
+.vs/
+.env*
+appsettings*.json
+*.user
+*.pfx
+*.pem
+*.log

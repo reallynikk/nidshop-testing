@@ -1,0 +1,56 @@
+{
+  "startedAt": "2026-12-03T06:39:10.396Z",
+  "baseURL": "http://127.0.0.1:5175",
+  "viewport": {
+    "width": 1366,
+    "height": 900
+  },
+  "node": "v26.13.1",
+  "checks": [
+    {
+      "id": "LAYOUT-01",
+      "title": "Форма входа",
+      "status": "passed",
+      "screenshot": "LAYOUT-01.png",
+      "durationMs": 1056
+    },
+    {
+      "id": "LAYOUT-02",
+      "title": "Экран маркета",
+      "status": "passed",
+      "screenshot": "LAYOUT-02.png",
+      "durationMs": 968
+    },
+    {
+      "id": "LAYOUT-03",
+      "title": "Экран редактора",
+      "status": "passed",
+      "screenshot": "LAYOUT-03.png",
+      "durationMs": 1282
+    },
+    {
+      "id": "CASE-01",
+      "title": "Вход покупателя",
+      "status": "passed",
+      "screenshot": "CASE-01.png",
+      "durationMs": 1948
+    },
+    {
+      "id": "CASE-02",
+      "title": "Поиск товара",
+      "status": "passed",
+      "screenshot": "CASE-02.png",
+      "durationMs": 880
+    },
+    {
+      "id": "CASE-03",
+      "title": "Добавление двустороннего макета в корзину",
+      "status": "passed",
+      "screenshot": "CASE-03.png",
+      "durationMs": 3716
+    }
+  ],
+  "browser": "158.0.8127.91",
+  "passed": 6,
+  "failed": 0
+}
